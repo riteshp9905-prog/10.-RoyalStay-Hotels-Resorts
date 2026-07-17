@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Book Your Stay | Royal Stay Hotels</title>
+
+<link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/responsive.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<header>
+
+    <div class="logo">
+
+        <i class="fa-solid fa-hotel"></i>
+
+        <span>Royal Stay</span>
+
+    </div>
+
+    <nav>
+
+        <ul>
+
+            <li><a href="../index.html">Home</a></li>
+
+            <li><a href="rooms.html">Rooms</a></li>
+
+            <li><a href="branches.html">Branches</a></li>
+
+            <li><a href="restaurant.html">Restaurant</a></li>
+
+            <li><a href="booking.html" class="active">Booking</a></li>
+
+            <li><a href="gallery.html">Gallery</a></li>
+
+            <li><a href="about.html">About</a></li>
+
+            <li><a href="contact.html">Contact</a></li>
+
+        </ul>
+
+    </nav>
+
+</header>
+
+<section class="pageHero">
+
+    <div class="pageOverlay">
+
+        <h1>Book Your Luxury Stay</h1>
+
+        <p>Reserve your dream room in just a few steps.</p>
+
+    </div>
+
+</section>
+
+<section class="bookingSection">
+
+    <div class="sectionTitle">
+
+        <h2>Hotel Booking Form</h2>
+
+        <p>Fill in your details below.</p>
+
+    </div>
+
+    <div class="bookingContainer">
+
+        <form class="bookingForm">
+
+<div class="inputBox">
+    <label>Full Name *</label>
+    <input type="text" id="fullName" placeholder="Enter Your Name" required>
+</div>
+
+<div class="inputBox">
+    <label>Mobile Number *</label>
+    <input type="tel" id="mobile" placeholder="Enter Mobile Number" required>
+</div>
+
+<div class="inputBox">
+    <label>Email Address *</label>
+    <input type="email" id="email" placeholder="Enter Email Address" required>
+</div>
+
+<div class="inputBox">
+    <label>Select Branch *</label>
+    <select id="bookingBranch" required>
+        <option value="">Select Branch</option>
+        <option>Mumbai</option>
+        <option>Pune</option>
+        <option>Goa</option>
+        <option>Nashik</option>
+        <option>Nagpur</option>
+        <option>Jaipur</option>
+        <option>Udaipur</option>
+        <option>Bengaluru</option>
+        <option>Hyderabad</option>
+    </select>
+</div>
+
+<div class="inputBox">
+    <label>Room Type *</label>
+    <select id="bookingRoom" required>
+        <option value="">Select Room</option>
+        <option>Single Deluxe</option>
+        <option>Double Deluxe</option>
+        <option>Executive Room</option>
+        <option>Luxury Suite</option>
+        <option>Family Suite</option>
+        <option>Honeymoon Suite</option>
+        <option>Presidential Suite</option>
+    </select>
+</div>
+
+<div class="inputBox">
+    <label>Check-In Date *</label>
+    <input type="date" id="checkIn" required>
+</div>
+
+<div class="inputBox">
+    <label>Check-Out Date *</label>
+    <input type="date" id="checkOut" required>
+</div>
+
+<div class="inputBox">
+    <label>Adults *</label>
+    <input type="number" id="adults" min="1" value="1" required>
+</div>
+
+<div class="inputBox">
+    <label>Children (Optional)</label>
+    <input type="number" id="children" min="0" value="0">
+</div>
+
+<div class="inputBox">
+    <label>Food Package (Optional)</label>
+    <select id="food">
+        <option>Breakfast Only</option>
+        <option>Breakfast + Lunch</option>
+        <option>Breakfast + Dinner</option>
+        <option>All Meals Included</option>
+    </select>
+</div>
+
+<div class="inputBox">
+    <label>Parking Required (Optional)</label>
+    <select id="parking">
+        <option>Yes</option>
+        <option>No</option>
+    </select>
+</div>
+
+<div class="inputBox fullWidth">
+    <label>Special Request (Optional)</label>
+    <textarea id="request" rows="5" placeholder="Write Your Special Request..."></textarea>
+</div>
+
+<button type="button" class="bookBtn" id="confirmBooking">
+    Confirm Booking
+</button>
+
+
+</form>
+
+<div class="bookingSummary">
+
+    <h2>Booking Summary</h2>
+
+    <hr>
+
+    <p><strong>Hotel :</strong> Royal Stay Hotels</p>
+
+    <p><strong>Branch :</strong> <span id="summaryBranch">Not Selected</span></p>
+
+    <p><strong>Room :</strong> <span id="summaryRoom">Not Selected</span></p>
+
+    <p><strong>Adults :</strong> <span id="summaryAdults">1</span></p>
+
+    <p><strong>Children :</strong> <span id="summaryChildren">0</span></p>
+
+    <p><strong>Food :</strong> <span id="summaryFood">Breakfast Only</span></p>
+
+    <p><strong>Parking :</strong> <span id="summaryParking">Yes</span></p>
+
+    <hr>
+
+    <h3>Total Amount</h3>
+
+    <h1 id="totalAmount">₹5,999</h1>
+
+    <button type="button" class="bookBtn" id="paymentBtn">
+    Proceed To Payment
+</button>
+
+</div>
+
+</div>
+
+</section>
+
+<script src="../js/script.js"></script>
+
+</body>
+
+</html>

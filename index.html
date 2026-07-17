@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Royal Stay Hotels & Resorts</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+
+    <header>
+
+        <div class="logo">
+
+            <i class="fa-solid fa-hotel"></i>
+
+            <span>Royal Stay</span>
+
+        </div>
+
+        <nav>
+
+    <ul>
+
+        <li><a href="index.html">Home</a></li>
+
+        <li><a href="pages/rooms.html">Rooms</a></li>
+
+        <li><a href="pages/branches.html">Branches</a></li>
+
+        <li><a href="pages/restaurant.html">Restaurant</a></li>
+        <li><a href="pages/booking.html">Booking</a></li>
+
+        <li><a href="pages/gallery.html">Gallery</a></li>
+
+        <li><a href="pages/about.html">About</a></li>
+
+        <li><a href="pages/contact.html">Contact</a></li>
+
+    </ul>
+
+</nav>
+
+        
+
+    </header>
+
+
+    <!-- ================= HERO ================= -->
+
+<section class="hero">
+
+    <div class="overlay">
+
+        <h1>
+            Welcome to Royal Stay Hotels & Resorts
+        </h1>
+
+        <p>
+            Luxury • Comfort • Premium Experience
+        </p>
+
+        <!-- Hero Buttons -->
+
+        <div class="heroButtons">
+
+          <button onclick="window.location.href='pages/rooms.html'">
+    Explore Hotels
+</button>
+
+<button onclick="window.location.href='pages/booking.html'">
+    Book Your Stay
+</button>
+
+        </div>
+
+    
+
+        <!-- ================= HERO SEARCH ================= -->
+
+        <div class="heroSearch">
+
+            <input
+                type="text"
+                id="branchSearch"
+                placeholder="Search Hotel Branch (e.g. Pune)">
+
+            <select id="roomSearch">
+
+                <option value="">Select Room</option>
+
+                <option value="Single Deluxe">Single Deluxe</option>
+
+                <option value="Double Deluxe">Double Deluxe</option>
+
+                <option value="Executive Room">Executive Room</option>
+
+                <option value="Luxury Suite">Luxury Suite</option>
+
+            </select>
+
+            <button id="searchBtn">
+                Search
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= FEATURED HOTELS ================= -->
+
+<section class="featured">
+
+    <h2>Featured Hotels</h2>
+
+    <p>Choose your perfect luxury stay across India</p>
+
+    <div class="hotelContainer">
+
+        <!-- Hotel 1 -->
+
+ <div class="hotelCard">
+
+    <div class="hotelImage">
+
+        <img src="images/hotels/mumbai-palace.jpg" alt="Mumbai Palace">
+
+        <span class="hotelBadge">
+            ⭐ 4.9
+        </span>
+
+        <span class="offerBadge">
+            20% OFF
+        </span>
+
+    </div>
+
+    <div class="hotelInfo">
+
+        <h3>Royal Stay Mumbai Palace</h3>
+
+        <p class="location">
+            📍 Mumbai, Maharashtra
+        </p>
+
+        <h4 class="price">
+            ₹5,999 <span>/ Night</span>
+        </h4>
+
+        <div class="facility">
+
+            <span>🏊 Pool</span>
+            <span>🌳 Garden</span>
+            <span>🍽 Restaurant</span>
+            <span>🚗 Parking</span>
+            <span>📶 WiFi</span>
+            <span>💪 Gym</span>
+
+        </div>
+
+        <div class="hotelButtons">
+
+            <button class="detailsBtn"
+onclick="window.location.href='pages/rooms.html'">
+    View Details
+</button>
+
+           
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- Hotel 2 -->
+
+<div class="hotelCard">
+
+    <div class="hotelImage">
+
+        <img src="images/hotels/goa-beach.jpg" alt="Goa Beach Resort">
+
+        <span class="hotelBadge">⭐ 4.8</span>
+
+        <span class="offerBadge">15% OFF</span>
+
+    </div>
+
+    <div class="hotelInfo">
+
+        <h3>Royal Stay Goa Beach Resort</h3>
+
+        <p class="location">📍 Goa</p>
+
+        <h4 class="price">₹7,499 <span>/ Night</span></h4>
+
+        <div class="facility">
+            <span>🏊 Pool</span>
+            <span>🏖 Beach</span>
+            <span>🍽 Restaurant</span>
+            <span>📶 WiFi</span>
+        </div>
+
+        <button class="detailsBtn"
+onclick="window.location.href='pages/rooms.html'">
+    View Details
+</button>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- Hotel 3 -->
+
+<div class="hotelCard">
+
+    <div class="hotelImage">
+
+        <img src="images/hotels/jaipur-palace.jpg" alt="Jaipur Palace">
+
+        <span class="hotelBadge">⭐ 5.0</span>
+
+        <span class="offerBadge">25% OFF</span>
+
+    </div>
+
+    <div class="hotelInfo">
+
+        <h3>Royal Stay Jaipur Palace</h3>
+
+        <p class="location">📍 Jaipur, Rajasthan</p>
+
+        <h4 class="price">₹8,999 <span>/ Night</span></h4>
+
+        <div class="facility">
+            <span>🏊 Pool</span>
+            <span>💪 Gym</span>
+            <span>🍽 Restaurant</span>
+            <span>🚗 Parking</span>
+        </div>
+
+    <button class="detailsBtn"
+onclick="window.location.href='pages/rooms.html'">
+    View Details
+</button>
+        </div>
+
+    </div>
+
+</div>
+
+    </div>
+
+</section>
+
+<!-- ================= SERVICES ================= -->
+
+<section class="services">
+
+    <div class="sectionTitle">
+
+        <h2>Why Choose Royal Stay?</h2>
+
+        <p>Luxury Services Designed for Your Comfort</p>
+
+    </div>
+
+   <div class="serviceContainer">
+
+    <div class="serviceCard">
+        <div class="icon"><i class="fa-solid fa-person-swimming"></i></div>
+        <h3>Swimming Pool</h3>
+        <p>Enjoy our luxurious outdoor and indoor pools.</p>
+    </div>
+
+    <div class="serviceCard">
+        <div class="icon"><i class="fa-solid fa-utensils"></i></div>
+        <h3>Restaurant</h3>
+        <p>Multi-cuisine dining with premium quality food.</p>
+    </div>
+
+    <div class="serviceCard">
+        <div class="icon"><i class="fa-solid fa-tree"></i></div>
+        <h3>Beautiful Garden</h3>
+        <p>Relax in our peaceful landscaped gardens.</p>
+    </div>
+
+    <div class="serviceCard">
+        <div class="icon"><i class="fa-solid fa-dumbbell"></i></div>
+        <h3>Fitness Center</h3>
+        <p>Modern gym with the latest equipment.</p>
+    </div>
+
+    <div class="serviceCard">
+        <div class="icon"><i class="fa-solid fa-square-parking"></i></div>
+        <h3>Free Parking</h3>
+        <p>Safe and secure parking for all guests.</p>
+    </div>
+
+    <div class="serviceCard">
+        <div class="icon"><i class="fa-solid fa-wifi"></i></div>
+        <h3>Free WiFi</h3>
+        <p>High-speed internet throughout the hotel.</p>
+    </div>
+
+</div>
+
+</section>
+
+
+<!-- ================= TOP BRANCHES ================= -->
+
+<section class="branches">
+
+    <div class="sectionTitle">
+
+        <h2>Our Top Hotel Branches</h2>
+
+        <p>Luxury destinations across India</p>
+
+    </div>
+
+    <div class="branchContainer">
+
+        <div class="branchCard">
+            <img src="images/branches/mumbai.jpg" alt="Mumbai">
+            <div class="branchInfo">
+                <h3>Mumbai Palace</h3>
+                <p>📍 Mumbai, Maharashtra</p>
+                <p>⭐ 4.9</p>
+                <button>View Branch</button>
+            </div>
+        </div>
+
+        <div class="branchCard">
+            <img src="images/branches/goa.jpg" alt="Goa">
+            <div class="branchInfo">
+                <h3>Goa Beach Resort</h3>
+                <p>📍 Goa</p>
+                <p>⭐ 4.8</p>
+                <button>View Branch</button>
+            </div>
+        </div>
+
+        <div class="branchCard">
+            <img src="images/branches/pune.jpg" alt="Pune">
+            <div class="branchInfo">
+                <h3>Pune Grand Hotel</h3>
+                <p>📍 Pune, Maharashtra</p>
+                <p>⭐ 4.8</p>
+                <button>View Branch</button>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= CUSTOMER REVIEWS ================= -->
+
+<section class="reviews">
+
+    <div class="sectionTitle">
+
+        <h2>What Our Guests Say</h2>
+
+        <p>Trusted by thousands of happy customers</p>
+
+    </div>
+
+    <div class="reviewContainer">
+
+        <div class="reviewCard">
+
+            <div class="stars">⭐⭐⭐⭐⭐</div>
+
+            <p>
+                "Excellent service, luxurious rooms, and delicious food.
+                One of the best hotel experiences ever."
+            </p>
+
+            <h3>Rahul Sharma</h3>
+
+            <span>Mumbai</span>
+
+        </div>
+
+        <div class="reviewCard">
+
+            <div class="stars">⭐⭐⭐⭐⭐</div>
+
+            <p>
+                "Beautiful swimming pool, clean rooms, and amazing staff.
+                Highly recommended!"
+            </p>
+
+            <h3>Priya Verma</h3>
+
+            <span>Pune</span>
+
+        </div>
+
+        <div class="reviewCard">
+
+            <div class="stars">⭐⭐⭐⭐⭐</div>
+
+            <p>
+                "Perfect place for a family vacation.
+                Great location and excellent hospitality."
+            </p>
+
+            <h3>Aman Patel</h3>
+
+            <span>Ahmedabad</span>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= FAQ ================= -->
+
+<section class="faq">
+
+    <div class="sectionTitle">
+
+        <h2>Frequently Asked Questions</h2>
+
+        <p>Everything you need to know before booking</p>
+
+    </div>
+
+    <div class="faqContainer">
+
+        <div class="faqItem">
+            <h3>🛏 What is the check-in and check-out time?</h3>
+            <p>Check-in starts from 2:00 PM and check-out is before 11:00 AM.</p>
+        </div>
+
+        <div class="faqItem">
+            <h3>🍽 Is breakfast included?</h3>
+            <p>Yes, complimentary breakfast is available for selected room types.</p>
+        </div>
+
+        <div class="faqItem">
+            <h3>🐶 Are pets allowed?</h3>
+            <p>Yes, selected branches provide pet-friendly rooms.</p>
+        </div>
+
+        <div class="faqItem">
+            <h3>📶 Is free WiFi available?</h3>
+            <p>Yes, high-speed WiFi is available in all rooms and public areas.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= NEWSLETTER ================= -->
+
+<section class="newsletter">
+
+    <h2>Subscribe For Exclusive Offers</h2>
+
+    <p>Get the latest discounts and luxury hotel updates.</p>
+
+    <form>
+
+        <input type="email" placeholder="Enter your email">
+
+        <button>Subscribe</button>
+
+    </form>
+
+</section>
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+    <h2>Royal Stay Hotels & Resorts</h2>
+
+    <p>Luxury • Comfort • Premium Experience</p>
+
+    <p>Email : info@royalstay.com</p>
+
+    <p>Phone : +91 9876543210</p>
+
+    <p>© 2026 Royal Stay Hotels & Resorts. All Rights Reserved.</p>
+
+</footer>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
